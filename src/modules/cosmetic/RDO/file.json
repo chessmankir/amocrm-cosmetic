@@ -1,0 +1,35 @@
+{
+    "_page": 1,
+    "_links": {
+        "self": {
+            "href": "https://chessmankir.amocrm.ru/api/v4/tasks?filter%5Bentity_id%5D=31314351&filter%5Bentity_type%5D=leads&page=1&limit=250"
+        }
+    },
+    "_embedded": {
+        "tasks": [
+            {
+                "id": 43196735,
+                "created_by": 0,
+                "updated_by": 0,
+                "created_at": 1782220957,
+                "updated_at": 1782220957,
+                "responsible_user_id": 13933998,
+                "group_id": 0,
+                "entity_id": 31314351,
+                "entity_type": "leads",
+                "duration": 0,
+                "is_completed": false,
+                "task_type_id": 1,
+                "text": "Проверить бюджет",
+                "result": [],
+                "complete_till": 1782307356,
+                "account_id": 33103246,
+                "_links": {
+                    "self": {
+                        "href": "https://chessmankir.amocrm.ru/api/v4/tasks/43196735?filter%5Bentity_id%5D=31314351&filter%5Bentity_type%5D=leads&page=1&limit=250"
+                    }
+                }
+            }
+        ]
+    }
+}
